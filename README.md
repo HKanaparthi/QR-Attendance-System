@@ -119,34 +119,5 @@ QR-Attendance-System/
 - `PUT /api/attendanceSession/:id` - Update session
 - `DELETE /api/attendanceSession/:id` - Delete session
 
-## Usage
 
-1. **Faculty Login**: Faculty members log in to create attendance sessions
-2. **Generate QR Code**: Faculty generates a unique QR code for each class/session
-3. **Student Attendance**: Students scan the QR code to mark their attendance
-4. **Track Attendance**: Faculty can view real-time attendance data
-5. **Session Management**: Manage multiple attendance sessions
 
-## Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-
-Your Name - your.email@example.com
-
-Project Link: [https://github.com/your-username/QR-Attendance-System](https://github.com/your-username/QR-Attendance-System)
-
-## Acknowledgments
-
-- Next.js team for the amazing framework
-- MongoDB team for the database solution
-- All contributors who helped make this project better
